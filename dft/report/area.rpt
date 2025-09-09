@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : UART_top
+Version: O-2018.06-SP1
+Date   : Mon Sep  8 23:45:16 2025
+****************************************
+
+Library(s) Used:
+
+    saed90nm_max (File: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db)
+
+Number of ports:                          280
+Number of nets:                           998
+Number of cells:                          694
+Number of combinational cells:            619
+Number of sequential cells:                59
+Number of macros/black boxes:               0
+Number of buf/inv:                        391
+Number of references:                       9
+
+Combinational area:               4925.030445
+Buf/Inv area:                     2638.540843
+Noncombinational area:            2155.622330
+Macro/Black Box area:                0.000000
+Net Interconnect area:             237.801828
+
+Total cell area:                  7080.652774
+Total area:                       7318.454602
+1

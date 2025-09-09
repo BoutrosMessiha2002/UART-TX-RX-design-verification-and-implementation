@@ -1,0 +1,92 @@
+
+
+
+                              IC Compiler II (TM)
+
+             Version O-2018.06-SP1 for linux64 - Jul 17, 2018 -SLE
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+set design UART_top
+UART_top
+set design_lib_path /home/ICer/UART/pnr/setup/script
+/home/ICer/UART/pnr/setup/script
+open_block $design_lib_path/${design}.dlib:${design}_setup.design
+Information: User units loaded from library 'saed90nm_max' (LNK-040)
+Opening block 'UART_top.dlib:UART_top_setup.design' in edit mode
+{UART_top.dlib:UART_top_setup.design}
+copy_block -from_block ${design}.dlib:${design}_setup.design -to_block ${design}_fp
+{UART_top.dlib:UART_top_fp.design}
+current_block ${design}_fp.design
+{UART_top.dlib:UART_top_fp.design}
+#start_gui
+set_attribute [get_layers {M1 M3 M5 M7 M9}] routing_direction horizontal
+Information: The design specific attribute override for layer 'M1' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M3' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M5' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M7' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M9' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+{M1 M3 M5 M7 M9}
+set_attribute [get_layers {M2 M4 M6 M8}] routing_direction vertical
+Information: The design specific attribute override for layer 'M2' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M4' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M6' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+Information: The design specific attribute override for layer 'M8' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+{M2 M4 M6 M8}
+set_attribute [get_layers {M1}] track_offset 0.03
+Information: The design specific attribute override for layer 'M1' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+{M1}
+set_attribute [get_layers {M2}] track_offset 0.03
+Information: The design specific attribute override for layer 'M2' is set in the current block 'UART_top_fp', because the actual library setting may not be overwritten. (ATTR-12)
+{M2}
+set_ignored_layers -max_routing_layer [get_layers {M8}]
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_fp.design
+Design 'UART_top' was successfully linked.
+1
+set_ignored_layers -max_routing_layer [get_layers {M9}]
+1
+set Name_unit [get_site_defs]
+{unit}
+set_attribute [get_site_defs $Name_unit] is_default true
+{unit}
+set_attribute [get_site_defs  $Name_unit] symmetry {Y}
+{unit}
+initialize_floorplan -core_utilization 0.5 -shape R -orientation N -core_offset {10} -side_ratio {1 1} -flip_first_row false
+Removing existing floorplan objects
+Creating core...
+Core utilization ratio = 50.51%
+Unplacing all cells...
+Creating site array...
+Creating routing tracks...
+Initializing floorplan completed.
+place_pins -ports [get_ports *]
+Begin building search trees for block UART_top.dlib:UART_top_fp.design
+Done building search trees for block UART_top.dlib:UART_top_fp.design (time 0s)
+
+Min routing layer: M1
+Max routing layer: M9
+
+
+Number of block ports: 40
+Number of block pin locations assigned from router: 0
+Number of PG ports on blocks: 0
+Number of pins created: 40
+CPU Time for Pin Placement: 00:00:00.00u 00:00:00.00s 00:00:00.01e: 
+Total Pin Placement CPU Time: 00:00:00.00u 00:00:00.00s 00:00:00.01e: 
+1
+save_block 
+Information: Saving block 'UART_top.dlib:UART_top_fp.design'
+1
+1
+icc2_shell> start_gui
+icc2_shell> exit
+Maximum memory usage for this session: 204.91 MB
+CPU usage for this session:      6 seconds (  0.00 hours)
+Elapsed time for this session:     20 seconds (  0.01 hours)
+Thank you for using IC Compiler II.

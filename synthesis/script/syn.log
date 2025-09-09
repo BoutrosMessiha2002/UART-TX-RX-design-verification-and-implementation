@@ -1,0 +1,555 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version O-2018.06-SP1 for linux64 - Jul 19, 2018 
+
+                    Copyright (c) 1988 - 2018 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+Initializing gui preferences from file  /home/ICer/.synopsys_dv_prefs.tcl
+lappend search_path "/home/ICer/Downloads/Lib/synopsys/models"
+. /home/synopsys/syn/O-2018.06-SP1/libraries/syn /home/synopsys/syn/O-2018.06-SP1/minpower/syn /home/synopsys/syn/O-2018.06-SP1/dw/syn_ver /home/synopsys/syn/O-2018.06-SP1/dw/sim_ver /home/ICer/Downloads/Lib/synopsys/models
+set lib "saed90nm_max.db"
+saed90nm_max.db
+set_app_var target_library $lib
+saed90nm_max.db
+set_app_var link_library "* $lib"
+* saed90nm_max.db
+sh rm -rf work
+sh mkdir -p work
+define_design_lib work -path ./work
+1
+set top UART_top
+UART_top
+analyze -format verilog -lib work ../../rtl/${top}.v 
+Running PRESTO HDLC
+Compiling source file ../../rtl/UART_top.v
+Opening include file ../../rtl/RX_data_sampling.v
+Opening include file ../../rtl/RX_deserializer.v
+Opening include file ../../rtl/RX_edge_bit_counter.v
+Opening include file ../../rtl/RX_FSM.v
+Opening include file ../../rtl/RX_parity_check.v
+Opening include file ../../rtl/RX_start_check.v
+Opening include file ../../rtl/RX_stop_check.v
+Opening include file ../../rtl/RX_top.v
+Opening include file ../../rtl/TX_FSM.v
+Opening include file ../../rtl/TX_MUX.v
+Opening include file ../../rtl/TX_Parity_calc.v
+Opening include file ../../rtl/TX_Serializer.v
+Opening include file ../../rtl/TX_top.v
+Opening include file ../../rtl/mux2to1.v
+Presto compilation completed successfully.
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+1
+elaborate ${top} -lib work
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/gtech.db'
+Loading db file '/home/synopsys/syn/O-2018.06-SP1/libraries/syn/standard.sldb'
+  Loading link library 'saed90nm_max'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully.
+Elaborated 1 design.
+Current design is now 'UART_top'.
+Information: Building the design 'mux2to1'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'UART_TX_top'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'UART_RX_top'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'TX_FSM'. (HDL-193)
+
+Statistics for case statements in always block at line 30 in file
+	'../../rtl/TX_FSM.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            36            |     no/auto      |
+===============================================
+
+Inferred memory devices in process
+	in routine TX_FSM line 22 in file
+		'../../rtl/TX_FSM.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  current_state_reg  | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'MUX'. (HDL-193)
+
+Statistics for case statements in always block at line 25 in file
+	'../../rtl/TX_MUX.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            27            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine MUX line 12 in file
+		'../../rtl/TX_MUX.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     TX_OUT_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'Parity_calc'. (HDL-193)
+
+Statistics for case statements in always block at line 25 in file
+	'../../rtl/TX_Parity_calc.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            35            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine Parity_calc line 12 in file
+		'../../rtl/TX_Parity_calc.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    par_data_reg     | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine Parity_calc line 25 in file
+		'../../rtl/TX_Parity_calc.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     par_bit_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'Serializer'. (HDL-193)
+
+Inferred memory devices in process
+	in routine Serializer line 15 in file
+		'../../rtl/TX_Serializer.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|    ser_data_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|      count_reg      | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|      count_reg      | Flip-flop |   1   |  N  | N  | N  | Y  | N  | N  | N  |
+|      data_reg       | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    ser_done_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|  Serializer/33   |   8    |    1    |      3       |
+======================================================
+Presto compilation completed successfully.
+Information: Building the design 'RX_FSM'. (HDL-193)
+
+Statistics for case statements in always block at line 80 in file
+	'../../rtl/RX_FSM.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            82            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 185 in file
+	'../../rtl/RX_FSM.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           194            |     no/auto      |
+===============================================
+
+Inferred memory devices in process
+	in routine RX_FSM line 46 in file
+		'../../rtl/RX_FSM.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  current_state_reg  | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine RX_FSM line 58 in file
+		'../../rtl/RX_FSM.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|  delay_parity_reg   | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+
+Inferred memory devices in process
+	in routine RX_FSM line 71 in file
+		'../../rtl/RX_FSM.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+| error_detected_reg  | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'edge_bit_counter'. (HDL-193)
+
+Inferred memory devices in process
+	in routine edge_bit_counter line 14 in file
+		'../../rtl/RX_edge_bit_counter.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     bit_cnt_reg     | Flip-flop |   4   |  Y  | N  | Y  | N  | N  | N  | N  |
+|    edge_cnt_reg     | Flip-flop |   6   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'data_sampling'. (HDL-193)
+
+Statistics for case statements in always block at line 18 in file
+	'../../rtl/RX_data_sampling.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            69            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine data_sampling line 18 in file
+		'../../rtl/RX_data_sampling.v'.
+====================================================================================
+|      Register Name       |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+====================================================================================
+|      test_bits_reg       | Flip-flop |   3   |  Y  | N  | Y  | N  | N  | N  | N  |
+| complete_sample_flag_reg | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+|     sampled_bit_reg      | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+====================================================================================
+Presto compilation completed successfully.
+Information: Building the design 'deserializer'. (HDL-193)
+
+Inferred memory devices in process
+	in routine deserializer line 13 in file
+		'../../rtl/RX_deserializer.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     P_DATA_reg      | Flip-flop |   8   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'parity_check'. (HDL-193)
+
+Inferred memory devices in process
+	in routine parity_check line 16 in file
+		'../../rtl/RX_parity_check.v'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|     par_err_reg     | Flip-flop |   1   |  N  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully.
+Information: Building the design 'strt_check'. (HDL-193)
+Presto compilation completed successfully.
+Information: Building the design 'stop_check'. (HDL-193)
+Presto compilation completed successfully.
+1
+current_design
+Current design is 'UART_top'.
+{UART_top}
+check_design
+ 
+****************************************
+check_design summary:
+Version:     O-2018.06-SP1
+Date:        Sat Aug 30 06:49:57 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      7
+    Unconnected ports (LINT-28)                                     7
+
+Cells                                                              20
+    Cells do not drive (LINT-1)                                     6
+    Leaf pins connected to undriven nets (LINT-58)                 10
+    Cells have undriven hier pins (LINT-59)                         4
+
+Nets                                                                2
+    Undriven nets (LINT-3)                                          2
+--------------------------------------------------------------------------------
+
+Warning: In design 'Serializer', cell 'C125' does not drive any nets. (LINT-1)
+Warning: In design 'RX_FSM', cell 'B_15' does not drive any nets. (LINT-1)
+Warning: In design 'RX_FSM', cell 'B_16' does not drive any nets. (LINT-1)
+Warning: In design 'RX_FSM', cell 'B_17' does not drive any nets. (LINT-1)
+Warning: In design 'RX_FSM', cell 'B_18' does not drive any nets. (LINT-1)
+Warning: In design 'edge_bit_counter', cell 'C129' does not drive any nets. (LINT-1)
+Warning: In design 'UART_top', net 'PAR_TYP' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'UART_top', net 'PAR_EN' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'Parity_calc', port 'busy' is not connected to any nets. (LINT-28)
+Warning: In design 'edge_bit_counter', port 'from_parity' is not connected to any nets. (LINT-28)
+Warning: In design 'deserializer', port 'PAR_EN' is not connected to any nets. (LINT-28)
+Warning: In design 'strt_check', port 'CLK' is not connected to any nets. (LINT-28)
+Warning: In design 'strt_check', port 'RST' is not connected to any nets. (LINT-28)
+Warning: In design 'stop_check', port 'CLK' is not connected to any nets. (LINT-28)
+Warning: In design 'stop_check', port 'RST' is not connected to any nets. (LINT-28)
+Warning: In design 'TX_FSM', input pin 'DATA1_0' of leaf cell 'C98' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'TX_FSM', input pin 'DATA1_0' of leaf cell 'C99' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'Parity_calc', input pin 'synch_enable' of leaf cell 'par_bit_reg' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'Parity_calc', input pin 'A' of leaf cell 'B_1' is connected to undriven net 'PAR_TYP'.  (LINT-58)
+Warning: In design 'Parity_calc', input pin 'A' of leaf cell 'I_1' is connected to undriven net 'PAR_TYP'.  (LINT-58)
+Warning: In design 'RX_FSM', input pin 'next_state' of leaf cell 'delay_parity_reg' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'edge_bit_counter', input pin 'B' of leaf cell 'C124' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'edge_bit_counter', input pin 'A' of leaf cell 'I_8' is connected to undriven net 'PAR_EN'.  (LINT-58)
+Warning: In design 'parity_check', input pin 'A' of leaf cell 'I_2' is connected to undriven net 'PAR_TYP'.  (LINT-58)
+Warning: In design 'parity_check', input pin 'A' of leaf cell 'B_1' is connected to undriven net 'PAR_TYP'.  (LINT-58)
+Warning: In design 'UART_top', input pin 'PAR_EN' of hierarchical cell 'U_UART_TX' has one or more internal loads, but is not connected to any nets. 'Logic 0' is assumed. (LINT-59)
+Warning: In design 'UART_top', input pin 'PAR_TYP' of hierarchical cell 'U_UART_TX' has one or more internal loads, but is not connected to any nets. 'Logic 0' is assumed. (LINT-59)
+Warning: In design 'UART_top', input pin 'PAR_EN' of hierarchical cell 'U_UART_RX' has one or more internal loads, but is not connected to any nets. 'Logic 0' is assumed. (LINT-59)
+Warning: In design 'UART_top', input pin 'PAR_TYP' of hierarchical cell 'U_UART_RX' has one or more internal loads, but is not connected to any nets. 'Logic 0' is assumed. (LINT-59)
+1
+source ../cons/cons.tcl
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Warning: Design rule attributes from the driving cell will be
+	set on the port. (UID-401)
+Current design is 'UART_top'.
+Current design is 'UART_top'.
+Current design is 'UART_top'.
+1
+link
+
+  Linking design 'UART_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (15 designs)              /home/ICer/UART/synthesis/script/UART_top.db, etc
+  saed90nm_max (library)      /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db
+
+1
+compile -map_effort high
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | O-2018.06-DWBB_201806.1 |     *     |
+| Licensed DW Building Blocks        |                         |           |
+============================================================================
+
+
+Information: There are 29 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'stop_check'
+  Processing 'strt_check'
+  Processing 'parity_check'
+  Processing 'deserializer'
+  Processing 'data_sampling'
+  Processing 'edge_bit_counter'
+  Processing 'RX_FSM'
+  Processing 'UART_RX_top'
+  Processing 'Serializer'
+  Processing 'Parity_calc'
+  Processing 'MUX'
+  Processing 'TX_FSM'
+  Processing 'UART_TX_top'
+  Processing 'mux2to1_0'
+  Processing 'mux2to1_1'
+  Processing 'UART_top'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Implementation Selection
+  ----------------------------------
+  Processing 'edge_bit_counter_DW01_cmp6_0'
+  Processing 'edge_bit_counter_DW01_dec_0'
+  Processing 'edge_bit_counter_DW01_inc_0'
+  Processing 'RX_FSM_DW01_cmp6_0'
+  Processing 'RX_FSM_DW01_dec_0'
+  Processing 'Serializer_DW01_inc_0'
+
+  Beginning Mapping Optimizations  (High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:02    5617.2      0.00       0.0     445.3                          
+    0:00:02    5617.2      0.00       0.0     445.3                          
+    0:00:02    5617.2      0.00       0.0     445.3                          
+    0:00:02    5617.2      0.00       0.0     445.3                          
+    0:00:02    5617.2      0.00       0.0     445.3                          
+    0:00:02    5320.4      0.48       0.8     284.1                          
+    0:00:02    5348.0      0.00       0.0     283.0                          
+    0:00:02    5338.8      0.22       0.3     283.0                          
+    0:00:02    5375.7      0.00       0.0     280.3                          
+    0:00:02    5375.7      0.00       0.0     280.3                          
+    0:00:02    5375.7      0.00       0.0     280.3                          
+    0:00:02    5375.7      0.00       0.0     280.3                          
+    0:00:02    5402.4      0.00       0.0     268.5                          
+    0:00:02    5478.0      0.00       0.0     247.3                          
+    0:00:02    5481.7      0.00       0.0     239.9                          
+    0:00:02    5507.5      0.00       0.0     233.2                          
+    0:00:02    5529.6      0.00       0.0     228.1                          
+    0:00:02    5549.9      0.00       0.0     224.9                          
+    0:00:02    5563.7      0.00       0.0     223.0                          
+    0:00:02    5565.5      0.00       0.0     222.8                          
+    0:00:02    5567.4      0.00       0.0     222.7                          
+    0:00:02    5567.4      0.00       0.0     222.7                          
+
+
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:02    5567.4      0.00       0.0     222.7                          
+    0:00:02    5567.4      0.00       0.0     222.7                          
+    0:00:02    5222.7      0.00       0.0     271.0                          
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:02    5222.7      0.00       0.0     271.0                          
+    0:00:03    5400.6      0.00       0.0     222.9 U_UART_RX/U_edge_bit_counter/net2673
+    0:00:03    5656.8      0.00       0.0     175.3 U_UART_RX/U_FSM/current_state[1]
+    0:00:03    5946.2      0.00       0.0     151.9 prescale[4]              
+    0:00:03    6011.6      0.00       0.0     131.1 U_UART_RX/U_edge_bit_counter/RST
+    0:00:03    6359.0      0.00       0.0      50.5 U_UART_RX/U_FSM/prescale[3]
+    0:00:03    6584.8      0.00       0.0      11.5 U_UART_RX/U_edge_bit_counter/net3437
+    0:00:03    6670.5      0.00       0.0       0.0                          
+
+
+  Beginning Area-Recovery Phase  (cleanup)
+  -----------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:03    6670.5      0.00       0.0       0.0                          
+    0:00:03    6670.5      0.00       0.0       0.0                          
+    0:00:03    6471.5      0.00       0.0       0.0                          
+    0:00:03    6359.0      0.00       0.0       0.0                          
+    0:00:03    6294.5      0.00       0.0       0.0                          
+    0:00:03    6252.1      0.00       0.0       0.0                          
+    0:00:03    6241.1      0.00       0.0       0.0                          
+    0:00:03    6241.1      0.00       0.0       0.0                          
+    0:00:03    6241.1      0.00       0.0       0.0                          
+    0:00:03    6160.0      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+    0:00:03    6155.4      0.00       0.0       0.0                          
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+1
+compile -top
+
+Information: There are 11 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+
+
+  Beginning Pass 1 Mapping
+  ------------------------
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+
+  Beginning Delay Optimization Phase
+  ----------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:00    6155.4      0.00       0.0       0.0                          
+    0:00:00    6155.4      0.00       0.0       0.0                          
+Loading db file '/home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+1
+report_timing -delay_type max -max_paths 20 > ../report/timing_setup.rpt
+report_timing -delay_type min -max_paths 20 > ../report/timing_hold.rpt
+report_area > ../report/area.rpt
+report_power > ../report/power.rpt
+write_sdc ../output/${top}.sdc
+1
+write -format verilog -hierarchy -output ../output/${top}.v
+Writing verilog file '/home/ICer/UART/synthesis/output/UART_top.v'.
+1
+write -format ddc -hierarchy -output ../output/${top}.ddc
+Writing ddc file '../output/UART_top.ddc'.
+1
+1
+dc_shell> exit
+
+Memory usage for main task 100 Mbytes.
+Memory usage for this session 100 Mbytes.
+CPU usage for this session 3 seconds ( 0.00 hours ).
+
+Thank you...

@@ -1,0 +1,73 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : UART_top
+Version: O-2018.06-SP1
+Date   : Mon Sep  8 23:45:16 2025
+****************************************
+
+
+Library(s) Used:
+
+    saed90nm_max (File: /home/ICer/Downloads/Lib/synopsys/models/saed90nm_max.db)
+
+
+Operating Conditions: WORST   Library: saed90nm_max
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+UART_top               8000              saed90nm_max
+mux2to1_1              ForQA             saed90nm_max
+mux2to1_2              ForQA             saed90nm_max
+mux2to1_0              ForQA             saed90nm_max
+strt_check             ForQA             saed90nm_max
+stop_check             ForQA             saed90nm_max
+data_sampling_test_1   8000              saed90nm_max
+deserializer_test_1    8000              saed90nm_max
+edge_bit_counter_test_1
+                       8000              saed90nm_max
+parity_check_test_1    ForQA             saed90nm_max
+UART_TX_top_test_1     8000              saed90nm_max
+TX_FSM_test_1          8000              saed90nm_max
+Parity_calc_test_1     8000              saed90nm_max
+MUX_test_1             ForQA             saed90nm_max
+Serializer_test_1      8000              saed90nm_max
+RX_FSM_test_1          8000              saed90nm_max
+UART_RX_top_test_1     8000              saed90nm_max
+
+
+Global Operating Voltage = 0.7  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+  Cell Internal Power  =   8.1153 uW   (73%)
+  Net Switching Power  =   3.0658 uW   (27%)
+                         ---------
+Total Dynamic Power    =  11.1810 uW  (100%)
+
+Cell Leakage Power     =  21.0948 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network  6.5894e-02            0.1147        1.1285e+05            0.2934  (   0.91%)
+register       7.8128e-02            0.1085        6.0973e+06            6.2840  (  19.47%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      7.9712            2.8426        1.4885e+07           25.6985  (  79.62%)
+--------------------------------------------------------------------------------------------------
+Total              8.1153 uW         3.0658 uW     2.1095e+07 pW        32.2758 uW
+1

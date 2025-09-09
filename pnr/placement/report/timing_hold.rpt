@@ -1,0 +1,729 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 20
+        -report_by design
+Design : UART_top
+Version: O-2018.06-SP1
+Date   : Sat Aug 30 07:00:52 2025
+****************************************
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[4] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[4]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[4]/QN (SDFFARX1)
+                                                   0.41      0.41 f
+  U_UART_TX/U_SERIALIZER/data_reg[2]/SI (SDFFARX1)
+                                                   0.00      0.41 f
+  data arrival time                                          0.41
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.41
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.34
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[3] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[4] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/QN (SDFFARX1)
+                                                   0.41      0.41 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/SI (SDFFARX1)
+                                                   0.00      0.41 f
+  data arrival time                                          0.41
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.41
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[3] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[1] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[3]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[3]/QN (SDFFARX1)
+                                                   0.41      0.41 f
+  U_UART_TX/U_SERIALIZER/data_reg[1]/SI (SDFFARX1)
+                                                   0.00      0.41 f
+  data arrival time                                          0.41
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[1]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.41
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_FSM/current_state_reg[1] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_FSM/current_state_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_FSM/current_state_reg[1]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_FSM/current_state_reg[1]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_FSM/current_state_reg[2]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_FSM/current_state_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[7] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[6] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[5] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[7] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_MUX/TX_OUT_reg (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[7]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[7]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_MUX/TX_OUT_reg/SI (SDFFARX1)         0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_MUX/TX_OUT_reg/CLK (SDFFARX1)        0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_SERIALIZER/count_reg[2]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/count_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[6] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[5] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[6]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[6]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_SERIALIZER/data_reg[5]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[5]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[0] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[3] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_SERIALIZER/data_reg[3]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[3]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_bit_reg (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[1] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[5] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[7] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[5]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[5]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_SERIALIZER/data_reg[7]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[7]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[1] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[0] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.35
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[7] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.36
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[1] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[0] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[1]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[1]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_SERIALIZER/data_reg[0]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/data_reg[0]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.36
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[3] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/data_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[2]/QN (SDFFARX1)
+                                                   0.42      0.42 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/SI (SDFFARX1)
+                                                   0.00      0.42 f
+  data arrival time                                          0.42
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.23      0.07
+  data required time                                         0.07
+  ------------------------------------------------------------------------
+  data required time                                         0.07
+  data arrival time                                         -0.42
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.36
+
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[4] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[5] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/QN (SDFFARX1)
+                                                   0.44      0.44 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/SI (SDFFARX1)
+                                                   0.00      0.44 f
+  data arrival time                                          0.44
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.24      0.06
+  data required time                                         0.06
+  ------------------------------------------------------------------------
+  data required time                                         0.06
+  data arrival time                                         -0.44
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.38
+
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_FSM/current_state_reg[0] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_SERIALIZER/count_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[2]/QN (SDFFARX1)
+                                                   0.46      0.46 f
+  U_UART_TX/U_FSM/current_state_reg[0]/SI (SDFFARX1)
+                                                   0.00      0.46 f
+  data arrival time                                          0.46
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_FSM/current_state_reg[0]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.24      0.06
+  data required time                                         0.06
+  ------------------------------------------------------------------------
+  data required time                                         0.06
+  data arrival time                                         -0.46
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.40
+
+
+
+  Startpoint: U_UART_TX/U_FSM/current_state_reg[2] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[3] (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_TX/U_FSM/current_state_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_TX/U_FSM/current_state_reg[2]/QN (SDFFARX1)
+                                                   0.46      0.46 f
+  U_UART_TX/U_SERIALIZER/count_reg[3]/SI (SDFFARX1)
+                                                   0.00      0.46 f
+  data arrival time                                          0.46
+
+  clock fun_tx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_TX/U_SERIALIZER/count_reg[3]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.30      0.30
+  library hold time                               -0.25      0.05
+  data required time                                         0.05
+  ------------------------------------------------------------------------
+  data required time                                         0.05
+  data arrival time                                         -0.46
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.41
+
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[0] (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[2] (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/QN (SDFFARX1)
+                                                   0.41      0.41 f
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/SI (SDFFARX1)
+                                                   0.00      0.41 f
+  data arrival time                                          0.41
+
+  clock fun_rx_clk (rise edge)                     0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/CLK (SDFFARX1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.10      0.10
+  library hold time                               -0.23     -0.13
+  data required time                                        -0.13
+  ------------------------------------------------------------------------
+  data required time                                        -0.13
+  data arrival time                                         -0.41
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.54
+
+
+1

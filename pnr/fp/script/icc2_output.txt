@@ -1,0 +1,70 @@
+
+icc2_shell> start_gui
+icc2_shell> open_block /home/ICer/UART/pnr/setup/script/UART_top.dlib:UART_top_fp.design
+Information: User units loaded from library 'saed90nm_max' (LNK-040)
+Opening block 'UART_top.dlib:UART_top_fp.design' in edit mode
+Begin building search trees for block UART_top.dlib:UART_top_fp.design
+Done building search trees for block UART_top.dlib:UART_top_fp.design (time 0s)
+icc2_shell> link_block
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_fp.design
+Design 'UART_top' was successfully linked.
+1
+icc2_shell> open_block /home/ICer/UART/pnr/setup/script/UART_top.dlib:UART_top_pp.design
+Opening block 'UART_top.dlib:UART_top_pp.design' in edit mode
+Information: loading PG routing via master rules, patterns, strategies and strategy via rules.
+Begin building search trees for block UART_top.dlib:UART_top_pp.design
+Done building search trees for block UART_top.dlib:UART_top_pp.design (time 0s)
+icc2_shell> link_block
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_pp.design
+Design 'UART_top' was successfully linked.
+1
+icc2_shell> open_block /home/ICer/UART/pnr/setup/script/UART_top.dlib:UART_top_pl.design
+Opening block 'UART_top.dlib:UART_top_pl.design' in edit mode
+Information: loading PG routing via master rules, patterns, strategies and strategy via rules.
+Begin building search trees for block UART_top.dlib:UART_top_pl.design
+Done building search trees for block UART_top.dlib:UART_top_pl.design (time 0s)
+icc2_shell> link_block
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_pl.design
+Design 'UART_top' was successfully linked.
+1
+icc2_shell> open_block /home/ICer/UART/pnr/setup/script/UART_top.dlib:UART_top_cts.design
+Opening block 'UART_top.dlib:UART_top_cts.design' in edit mode
+Information: loading PG routing via master rules, patterns, strategies and strategy via rules.
+Begin building search trees for block UART_top.dlib:UART_top_cts.design
+Done building search trees for block UART_top.dlib:UART_top_cts.design (time 0s)
+icc2_shell> link_block
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_cts.design
+Information: Clearing abstracted power annotation ... 
+Design 'UART_top' was successfully linked.
+1
+icc2_shell> open_block /home/ICer/UART/pnr/setup/script/UART_top.dlib:UART_top_rt.design
+Opening block 'UART_top.dlib:UART_top_rt.design' in edit mode
+Information: loading PG routing via master rules, patterns, strategies and strategy via rules.
+Begin building search trees for block UART_top.dlib:UART_top_rt.design
+Done building search trees for block UART_top.dlib:UART_top_rt.design (time 0s)
+icc2_shell> link_block
+Using libraries: UART_top.dlib saed90nm_max
+Warning: In library UART_top.dlib, no block views exist for block UART_top. (LNK-064)
+Visiting block UART_top.dlib:UART_top_rt.design
+Information: Clearing abstracted power annotation ... 
+Design 'UART_top' was successfully linked.
+1
+icc2_shell> set_working_design_stack UART_top.dlib:UART_top_fp.design
+icc2_shell> set_working_design_stack UART_top.dlib:UART_top_rt.design
+icc2_shell> set_working_design_stack UART_top.dlib:UART_top_cts.design
+icc2_shell> set_working_design_stack UART_top.dlib:UART_top_pl.design
+icc2_shell> set_working_design_stack UART_top.dlib:UART_top_pp.design
+icc2_shell> exit
+Maximum memory usage for this session: 290.93 MB
+CPU usage for this session:     30 seconds (  0.01 hours)
+Elapsed time for this session:    587 seconds (  0.16 hours)
+Thank you for using IC Compiler II.
+

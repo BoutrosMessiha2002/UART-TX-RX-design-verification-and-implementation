@@ -1,0 +1,83 @@
+VERSION 5.5 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN UART_top ;
+
+SCANCHAINS 3 ;
+
+- 1
++ START PIN scan_in_0
++ FLOATING U_UART_RX/U_FSM/current_state_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_FSM/current_state_reg[1] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_FSM/current_state_reg[2] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_FSM/delay_parity_reg ( IN SI ) ( OUT QN )
+           U_UART_RX/U_FSM/error_detected_reg ( IN SI ) ( OUT Q )
+           U_UART_RX/U_data_sampling/complete_sample_flag_reg ( IN SI ) ( OUT QN )
+           U_UART_RX/U_data_sampling/sampled_bit_reg ( IN SI ) ( OUT QN )
+           U_UART_RX/U_data_sampling/test_bits_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_data_sampling/test_bits_reg[1] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_data_sampling/test_bits_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[1] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[3] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[4] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[5] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[6] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_edge_bit_counter/bit_cnt_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_deserializer/P_DATA_reg[7] ( IN SI ) ( OUT Q )
++ PARTITION scan_clk_45_45
++ STOP PIN scan_out_0 ;
+
+- 2
++ START PIN scan_in_1
++ FLOATING U_UART_RX/U_edge_bit_counter/bit_cnt_reg[1] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_edge_bit_counter/bit_cnt_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4] ( IN SI ) ( OUT QN )
+           U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5] ( IN SI ) ( OUT Q )
+           U_UART_RX/U_parity_check/par_err_reg ( IN SI ) ( OUT QN )
+           U_UART_TX/U_FSM/current_state_reg[0] ( IN SI ) ( OUT Q )
+           U_UART_TX/U_FSM/current_state_reg[1] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_FSM/current_state_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_bit_reg ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[1] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[3] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_MUX/TX_OUT_reg ( IN SI ) ( OUT Q )
++ PARTITION scan_clk_45_45
++ STOP PIN scan_out_1 ;
+
+- 3
++ START PIN scan_in_2
++ FLOATING U_UART_TX/U_PARITY_CALC/par_data_reg[4] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[5] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[6] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_PARITY_CALC/par_data_reg[7] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/count_reg[0] ( IN SI ) ( OUT Q )
+           U_UART_TX/U_SERIALIZER/count_reg[1] ( IN SI ) ( OUT Q )
+           U_UART_TX/U_SERIALIZER/count_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/count_reg[3] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/count_reg[4] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[0] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[1] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[2] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[3] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[4] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[5] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[6] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/data_reg[7] ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/ser_data_reg ( IN SI ) ( OUT QN )
+           U_UART_TX/U_SERIALIZER/ser_done_reg ( IN SI ) ( OUT Q )
++ PARTITION scan_clk_45_45
++ STOP PIN scan_out_2 ;
+
+END SCANCHAINS
+
+END DESIGN

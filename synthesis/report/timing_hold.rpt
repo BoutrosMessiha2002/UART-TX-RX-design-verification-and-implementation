@@ -1,0 +1,1504 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 20
+Design : UART_top
+Version: O-2018.06-SP1
+Date   : Sat Aug 30 06:50:01 2025
+****************************************
+
+Operating Conditions: WORST   Library: saed90nm_max
+Wire Load Model Mode: enclosed
+
+  Startpoint: U_UART_RX/U_data_sampling/sampled_bit_reg
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/sampled_bit_reg
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_data_sampling/sampled_bit_reg/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_data_sampling/sampled_bit_reg/QN (DFFARX1)
+                                                          0.45       0.45 r
+  U_UART_RX/U_data_sampling/U4/QN (OAI22X1)               0.43       0.88 f
+  U_UART_RX/U_data_sampling/sampled_bit_reg/D (DFFARX1)
+                                                          0.03       0.91 f
+  data arrival time                                                  0.91
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_data_sampling/sampled_bit_reg/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.05       0.05
+  data required time                                                 0.05
+  --------------------------------------------------------------------------
+  data required time                                                 0.05
+  data arrival time                                                 -0.91
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.87
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/QN (DFFARX2)
+                                                          0.49       0.49 f
+  U_UART_RX/U_edge_bit_counter/U21/QN (NAND4X0)           0.32       0.81 r
+  U_UART_RX/U_edge_bit_counter/U75/QN (NAND2X0)           0.17       0.98 f
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/D (DFFARX2)
+                                                          0.03       1.01 f
+  data arrival time                                                  1.01
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/CLK (DFFARX2)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.01
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.97
+
+
+  Startpoint: U_UART_RX/U_data_sampling/complete_sample_flag_reg
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/complete_sample_flag_reg
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/Q (DFFARX1)
+                                                          0.68       0.68 f
+  U_UART_RX/U_data_sampling/U3/Q (AO21X1)                 0.35       1.03 f
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/D (DFFARX1)
+                                                          0.03       1.07 f
+  data arrival time                                                  1.07
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.07
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.02
+
+
+  Startpoint: U_UART_RX/U_FSM/error_detected_reg
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_FSM/error_detected_reg
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_FSM/error_detected_reg/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_RX/U_FSM/error_detected_reg/QN (DFFARX1)         0.47       0.47 r
+  U_UART_RX/U_FSM/U32/Q (AO221X1)                         0.44       0.91 r
+  U_UART_RX/U_FSM/U65/QN (NAND2X1)                        0.15       1.06 f
+  U_UART_RX/U_FSM/error_detected_reg/D (DFFARX1)          0.03       1.10 f
+  data arrival time                                                  1.10
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_FSM/error_detected_reg/CLK (DFFARX1)        0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.10
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.05
+
+
+  Startpoint: U_UART_RX/U_data_sampling/test_bits_reg[2]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/test_bits_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/Q (DFFARX1)
+                                                          0.68       0.68 f
+  U_UART_RX/U_data_sampling/U13/Q (AO22X1)                0.44       1.13 f
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/D (DFFARX1)
+                                                          0.03       1.16 f
+  data arrival time                                                  1.16
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.12
+
+
+  Startpoint: U_UART_RX/U_data_sampling/test_bits_reg[1]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/test_bits_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/Q (DFFARX1)
+                                                          0.68       0.68 f
+  U_UART_RX/U_data_sampling/U10/Q (AO22X1)                0.45       1.13 f
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/D (DFFARX1)
+                                                          0.03       1.16 f
+  data arrival time                                                  1.16
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.16
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.12
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/Q (DFFARX1)
+                                                          0.68       0.68 f
+  U_UART_RX/U_edge_bit_counter/U6/Q (AO22X1)              0.48       1.16 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/D (DFFARX1)
+                                                          0.03       1.19 f
+  data arrival time                                                  1.19
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.15
+
+
+  Startpoint: U_UART_RX/U_FSM/delay_parity_reg/CLK
+              (internal path startpoint clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_FSM/current_state_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.00       0.00 r
+  U_UART_RX/U_FSM/delay_parity_reg/CLK (DFFARX1)          0.00       0.00 r
+  U_UART_RX/U_FSM/delay_parity_reg/Q (DFFARX1)            0.65       0.65 r
+  U_UART_RX/U_FSM/U64/QN (NOR2X0)                         0.15       0.80 f
+  U_UART_RX/U_FSM/U27/Q (AO222X1)                         0.39       1.19 f
+  U_UART_RX/U_FSM/current_state_reg[2]/D (DFFARX1)        0.03       1.22 f
+  data arrival time                                                  1.22
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_FSM/current_state_reg[2]/CLK (DFFARX1)      0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.18
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/Q (DFFARX1)
+                                                          0.70       0.70 f
+  U_UART_RX/U_edge_bit_counter/U5/Q (AO22X1)              0.56       1.26 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/D (DFFARX1)
+                                                          0.03       1.29 f
+  data arrival time                                                  1.29
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.29
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.25
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/Q (DFFARX1)
+                                                          0.65       0.65 r
+  U_UART_RX/U_edge_bit_counter/U88/Q (XOR2X1)             0.36       1.01 f
+  U_UART_RX/U_edge_bit_counter/U9/Q (AO22X1)              0.28       1.29 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/D (DFFARX1)
+                                                          0.03       1.32 f
+  data arrival time                                                  1.32
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.32
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.28
+
+
+  Startpoint: U_UART_RX/U_FSM/current_state_reg[1]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_FSM/current_state_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_FSM/current_state_reg[1]/CLK (DFFARX1)      0.00       0.00 r
+  U_UART_RX/U_FSM/current_state_reg[1]/QN (DFFARX1)       0.41       0.41 f
+  U_UART_RX/U_FSM/U73/Q (AND3X1)                          0.42       0.84 f
+  U_UART_RX/U_FSM/U28/Q (AO21X1)                          0.46       1.30 f
+  U_UART_RX/U_FSM/current_state_reg[1]/D (DFFARX1)        0.03       1.33 f
+  data arrival time                                                  1.33
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_FSM/current_state_reg[1]/CLK (DFFARX1)      0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.33
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.28
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/Q (DFFARX1)
+                                                          0.66       0.66 r
+  U_UART_RX/U_edge_bit_counter/U11/SO (HADDX1)            0.36       1.02 f
+  U_UART_RX/U_edge_bit_counter/U4/Q (AO22X1)              0.28       1.30 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/D (DFFARX1)
+                                                          0.03       1.33 f
+  data arrival time                                                  1.33
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.33
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.29
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/QN (DFFARX1)
+                                                          0.47       0.47 r
+  U_UART_RX/U_edge_bit_counter/U35/ZN (INVX0)             0.30       0.77 f
+  U_UART_RX/U_edge_bit_counter/U10/Q (AO22X1)             0.55       1.31 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/D (DFFARX1)
+                                                          0.03       1.34 f
+  data arrival time                                                  1.34
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.34
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.30
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/QN (DFFARX2)
+                                                          0.48       0.48 r
+  U_UART_RX/U_edge_bit_counter/U34/ZN (INVX0)             0.30       0.77 f
+  U_UART_RX/U_edge_bit_counter/U3/Q (AO22X1)              0.55       1.32 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/D (DFFARX2)
+                                                          0.03       1.36 f
+  data arrival time                                                  1.36
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.10 r
+  library hold time                                      -0.05       0.05
+  data required time                                                 0.05
+  --------------------------------------------------------------------------
+  data required time                                                 0.05
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.31
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[6]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U29/Q (AO22X1)                 0.63       1.33 f
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/D (DFFARX1)      0.03       1.36 f
+  data arrival time                                                  1.36
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.32
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[2]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U21/Q (AO22X1)                 0.63       1.33 f
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/D (DFFARX1)      0.03       1.36 f
+  data arrival time                                                  1.36
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.32
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[3]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U23/Q (AO22X1)                 0.64       1.33 f
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/D (DFFARX1)      0.03       1.36 f
+  data arrival time                                                  1.36
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.32
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[0]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U18/Q (AO22X1)                 0.64       1.33 f
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/D (DFFARX1)      0.03       1.36 f
+  data arrival time                                                  1.36
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.36
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.32
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[7]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[7]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[7]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[7]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U32/Q (AO22X1)                 0.65       1.34 f
+  U_UART_RX/U_deserializer/P_DATA_reg[7]/D (DFFARX1)      0.03       1.37 f
+  data arrival time                                                  1.37
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[7]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.37
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.33
+
+
+  Startpoint: U_UART_RX/U_deserializer/P_DATA_reg[5]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/Q (DFFARX1)      0.69       0.69 f
+  U_UART_RX/U_deserializer/U27/Q (AO22X1)                 0.65       1.35 f
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/D (DFFARX1)      0.03       1.38 f
+  data arrival time                                                  1.38
+
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/CLK (DFFARX1)
+                                                          0.00       0.10 r
+  library hold time                                      -0.06       0.04
+  data required time                                                 0.04
+  --------------------------------------------------------------------------
+  data required time                                                 0.04
+  data arrival time                                                 -1.38
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.34
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[1]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[1]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[1]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U11/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[1]/D (DFFARX1)          0.03       1.12 f
+  data arrival time                                                  1.12
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[1]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.88
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[7]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[7]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[7]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[7]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U17/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[7]/D (DFFARX1)          0.03       1.12 f
+  data arrival time                                                  1.12
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[7]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.88
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[5]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[5]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[5]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U15/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[5]/D (DFFARX1)          0.03       1.12 f
+  data arrival time                                                  1.12
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[5]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.88
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[3]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[3]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[3]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U13/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[3]/D (DFFARX1)          0.03       1.12 f
+  data arrival time                                                  1.12
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[3]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.88
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[0]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[0]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[0]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U10/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[0]/D (DFFARX1)          0.03       1.13 f
+  data arrival time                                                  1.13
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[0]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.89
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[6]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[6]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[6]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U16/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[6]/D (DFFARX1)          0.03       1.13 f
+  data arrival time                                                  1.13
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[6]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.89
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[4]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[4]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U14/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[4]/D (DFFARX1)          0.03       1.13 f
+  data arrival time                                                  1.13
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[4]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.89
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/data_reg[2]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/data_reg[2]/CLK (DFFARX1)        0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/data_reg[2]/Q (DFFARX1)          0.68       0.68 f
+  U_UART_TX/U_SERIALIZER/U12/Q (AO22X1)                   0.41       1.09 f
+  U_UART_TX/U_SERIALIZER/data_reg[2]/D (DFFARX1)          0.03       1.13 f
+  data arrival time                                                  1.13
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/data_reg[2]/CLK (DFFARX1)        0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.89
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_bit_reg
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_bit_reg
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/Q (DFFARX1)         0.68       0.68 f
+  U_UART_TX/U_PARITY_CALC/U2/Q (AO22X1)                   0.46       1.15 f
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/D (DFFARX1)         0.03       1.18 f
+  data arrival time                                                  1.18
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_bit_reg/CLK (DFFARX1)       0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.94
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/ser_data_reg
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/ser_data_reg
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/ser_data_reg/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/ser_data_reg/Q (DFFARX1)         0.69       0.69 f
+  U_UART_TX/U_SERIALIZER/U18/Q (AO222X1)                  0.46       1.15 f
+  U_UART_TX/U_SERIALIZER/ser_data_reg/D (DFFARX1)         0.03       1.18 f
+  data arrival time                                                  1.18
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/ser_data_reg/CLK (DFFARX1)       0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.95
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[2]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/Q (DFFARX1)     0.69       0.69 f
+  U_UART_TX/U_PARITY_CALC/U11/Q (AO22X1)                  0.48       1.18 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/D (DFFARX1)     0.03       1.21 f
+  data arrival time                                                  1.21
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.21
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.97
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[6]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/Q (DFFARX1)     0.69       0.69 f
+  U_UART_TX/U_PARITY_CALC/U15/Q (AO22X1)                  0.48       1.18 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/D (DFFARX1)     0.03       1.21 f
+  data arrival time                                                  1.21
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.21
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.97
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[1]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/Q (DFFARX1)     0.69       0.69 f
+  U_UART_TX/U_PARITY_CALC/U10/Q (AO22X1)                  0.49       1.18 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/D (DFFARX1)     0.03       1.21 f
+  data arrival time                                                  1.21
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.21
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.97
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/ser_data_reg
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_MUX/TX_OUT_reg
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  MUX                ForQA                 saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/ser_data_reg/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/ser_data_reg/Q (DFFARX1)         0.69       0.69 f
+  U_UART_TX/U_SERIALIZER/ser_data (Serializer)            0.00       0.69 f
+  U_UART_TX/U_MUX/ser_data (MUX)                          0.00       0.69 f
+  U_UART_TX/U_MUX/U6/QN (NAND3X0)                         0.34       1.03 r
+  U_UART_TX/U_MUX/U3/QN (NAND2X1)                         0.16       1.19 f
+  U_UART_TX/U_MUX/TX_OUT_reg/D (DFFARX1)                  0.03       1.22 f
+  data arrival time                                                  1.22
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_MUX/TX_OUT_reg/CLK (DFFARX1)                0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.98
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[3]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/Q (DFFARX1)     0.69       0.69 f
+  U_UART_TX/U_PARITY_CALC/U12/Q (AO22X1)                  0.49       1.19 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/D (DFFARX1)     0.03       1.22 f
+  data arrival time                                                  1.22
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.98
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[7]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[7]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/Q (DFFARX1)     0.69       0.69 f
+  U_UART_TX/U_PARITY_CALC/U16/Q (AO22X1)                  0.49       1.19 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/D (DFFARX1)     0.03       1.22 f
+  data arrival time                                                  1.22
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.98
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[0]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/Q (DFFARX1)     0.70       0.70 f
+  U_UART_TX/U_PARITY_CALC/U9/Q (AO22X1)                   0.50       1.20 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/D (DFFARX1)     0.03       1.23 f
+  data arrival time                                                  1.23
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.23
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.99
+
+
+  Startpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/CLK (DFFARX1)
+                                                          0.00       0.00 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/Q (DFFARX1)     0.70       0.70 f
+  U_UART_TX/U_PARITY_CALC/U13/Q (AO22X1)                  0.50       1.20 f
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/D (DFFARX1)     0.03       1.23 f
+  data arrival time                                                  1.23
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/CLK (DFFARX1)
+                                                          0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.23
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.99
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[0]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/ser_done_reg
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[0]/CLK (DFFASX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[0]/QN (DFFASX1)        0.53       0.53 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.38       0.91 r
+  U_UART_TX/U_SERIALIZER/U60/QN (NOR2X0)                  0.34       1.25 f
+  U_UART_TX/U_SERIALIZER/ser_done_reg/D (DFFARX1)         0.03       1.28 f
+  data arrival time                                                  1.28
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_SERIALIZER/ser_done_reg/CLK (DFFARX1)       0.00       0.30 r
+  library hold time                                      -0.06       0.24
+  data required time                                                 0.24
+  --------------------------------------------------------------------------
+  data required time                                                 0.24
+  data arrival time                                                 -1.28
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.04
+
+
+  Startpoint: U_UART_TX/U_FSM/current_state_reg[2]/CLK
+              (internal path startpoint clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_FSM/current_state_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  TX_FSM             8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.00       0.00 r
+  U_UART_TX/U_FSM/current_state_reg[2]/CLK (DFFARX1)      0.00       0.00 r
+  U_UART_TX/U_FSM/current_state_reg[2]/QN (DFFARX1)       0.45       0.45 r
+  U_UART_TX/U_FSM/U9/ZN (INVX0)                           0.15       0.60 f
+  U_UART_TX/U_FSM/U5/QN (NAND3X1)                         0.52       1.12 r
+  U_UART_TX/U_FSM/U21/QN (NAND2X0)                        0.14       1.26 f
+  U_UART_TX/U_FSM/current_state_reg[1]/D (DFFARX1)        0.03       1.29 f
+  data arrival time                                                  1.29
+
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.30       0.30
+  U_UART_TX/U_FSM/current_state_reg[1]/CLK (DFFARX1)      0.00       0.30 r
+  library hold time                                      -0.07       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -1.29
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.06
+
+
+1

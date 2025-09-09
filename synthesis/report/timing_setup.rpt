@@ -1,0 +1,2061 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 20
+Design : UART_top
+Version: O-2018.06-SP1
+Date   : Sat Aug 30 06:50:01 2025
+****************************************
+
+Operating Conditions: WORST   Library: saed90nm_max
+Wire Load Model Mode: enclosed
+
+  Startpoint: prescale[0]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/test_bits_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[0] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[0] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U_FSM/prescale[0] (RX_FSM)                    0.00       0.11 f
+  U_UART_RX/U_FSM/U17/ZN (INVX0)                          0.26       0.36 r
+  U_UART_RX/U_FSM/U18/ZN (INVX0)                          0.28       0.64 f
+  U_UART_RX/U_FSM/U96/QN (NOR2X0)                         0.36       1.00 r
+  U_UART_RX/U_FSM/U80/ZN (INVX0)                          0.44       1.44 f
+  U_UART_RX/U_FSM/U69/QN (NOR2X0)                         0.31       1.76 r
+  U_UART_RX/U_FSM/U72/ZN (INVX0)                          0.31       2.07 f
+  U_UART_RX/U_FSM/U98/QN (NOR2X0)                         0.31       2.38 r
+  U_UART_RX/U_FSM/U82/ZN (INVX0)                          0.31       2.69 f
+  U_UART_RX/U_FSM/U100/QN (NOR2X0)                        0.31       3.00 r
+  U_UART_RX/U_FSM/U83/ZN (INVX0)                          0.31       3.31 f
+  U_UART_RX/U_FSM/U101/QN (NOR2X0)                        0.32       3.63 r
+  U_UART_RX/U_FSM/U102/Q (AO21X1)                         0.48       4.11 r
+  U_UART_RX/U_FSM/U105/Q (XOR2X1)                         0.34       4.45 f
+  U_UART_RX/U_FSM/U46/Q (OR4X1)                           0.35       4.80 f
+  U_UART_RX/U_FSM/U57/QN (NOR4X0)                         0.42       5.22 r
+  U_UART_RX/U_FSM/U93/ZN (INVX0)                          0.32       5.54 f
+  U_UART_RX/U_FSM/U90/QN (NAND2X0)                        0.29       5.83 r
+  U_UART_RX/U_FSM/U52/QN (NAND2X1)                        0.20       6.03 f
+  U_UART_RX/U_FSM/U42/Q (OR2X1)                           0.44       6.47 f
+  U_UART_RX/U_FSM/dat_samp_en (RX_FSM)                    0.00       6.47 f
+  U_UART_RX/U_data_sampling/dat_samp_en (data_sampling)
+                                                          0.00       6.47 f
+  U_UART_RX/U_data_sampling/U56/Q (OA21X1)                0.57       7.04 f
+  U_UART_RX/U_data_sampling/U38/Q (AND2X1)                0.38       7.41 f
+  U_UART_RX/U_data_sampling/U57/QN (NAND2X0)              0.28       7.69 r
+  U_UART_RX/U_data_sampling/U13/Q (AO22X1)                0.48       8.17 r
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/D (DFFARX1)
+                                                          0.03       8.20 r
+  data arrival time                                                  8.20
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_data_sampling/test_bits_reg[2]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -8.20
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.35
+
+
+  Startpoint: prescale[0]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/test_bits_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[0] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[0] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U_FSM/prescale[0] (RX_FSM)                    0.00       0.11 f
+  U_UART_RX/U_FSM/U17/ZN (INVX0)                          0.26       0.36 r
+  U_UART_RX/U_FSM/U18/ZN (INVX0)                          0.28       0.64 f
+  U_UART_RX/U_FSM/U96/QN (NOR2X0)                         0.36       1.00 r
+  U_UART_RX/U_FSM/U80/ZN (INVX0)                          0.44       1.44 f
+  U_UART_RX/U_FSM/U69/QN (NOR2X0)                         0.31       1.76 r
+  U_UART_RX/U_FSM/U72/ZN (INVX0)                          0.31       2.07 f
+  U_UART_RX/U_FSM/U98/QN (NOR2X0)                         0.31       2.38 r
+  U_UART_RX/U_FSM/U82/ZN (INVX0)                          0.31       2.69 f
+  U_UART_RX/U_FSM/U100/QN (NOR2X0)                        0.31       3.00 r
+  U_UART_RX/U_FSM/U83/ZN (INVX0)                          0.31       3.31 f
+  U_UART_RX/U_FSM/U101/QN (NOR2X0)                        0.32       3.63 r
+  U_UART_RX/U_FSM/U102/Q (AO21X1)                         0.48       4.11 r
+  U_UART_RX/U_FSM/U105/Q (XOR2X1)                         0.34       4.45 f
+  U_UART_RX/U_FSM/U46/Q (OR4X1)                           0.35       4.80 f
+  U_UART_RX/U_FSM/U57/QN (NOR4X0)                         0.42       5.22 r
+  U_UART_RX/U_FSM/U93/ZN (INVX0)                          0.32       5.54 f
+  U_UART_RX/U_FSM/U90/QN (NAND2X0)                        0.29       5.83 r
+  U_UART_RX/U_FSM/U52/QN (NAND2X1)                        0.20       6.03 f
+  U_UART_RX/U_FSM/U42/Q (OR2X1)                           0.44       6.47 f
+  U_UART_RX/U_FSM/dat_samp_en (RX_FSM)                    0.00       6.47 f
+  U_UART_RX/U_data_sampling/dat_samp_en (data_sampling)
+                                                          0.00       6.47 f
+  U_UART_RX/U_data_sampling/U56/Q (OA21X1)                0.57       7.04 f
+  U_UART_RX/U_data_sampling/U24/QN (NAND4X0)              0.30       7.34 r
+  U_UART_RX/U_data_sampling/U58/QN (NOR2X0)               0.19       7.53 f
+  U_UART_RX/U_data_sampling/U44/ZN (INVX0)                0.25       7.78 r
+  U_UART_RX/U_data_sampling/U10/Q (AO22X1)                0.31       8.09 r
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/D (DFFARX1)
+                                                          0.03       8.12 r
+  data arrival time                                                  8.12
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_data_sampling/test_bits_reg[1]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -8.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.43
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U14/Q (AND2X1)             0.49       6.54 r
+  U_UART_RX/U_edge_bit_counter/U43/ZN (INVX0)             0.28       6.82 f
+  U_UART_RX/U_edge_bit_counter/U85/QN (NOR2X0)            0.35       7.17 r
+  U_UART_RX/U_edge_bit_counter/U21/QN (NAND4X0)           0.62       7.79 f
+  U_UART_RX/U_edge_bit_counter/U75/QN (NAND2X0)           0.16       7.95 r
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/D (DFFARX2)
+                                                          0.03       7.99 r
+  data arrival time                                                  7.99
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[3]/CLK (DFFARX2)
+                                                          0.00       9.90 r
+  library setup time                                     -0.38       9.52
+  data required time                                                 9.52
+  --------------------------------------------------------------------------
+  data required time                                                 9.52
+  data arrival time                                                 -7.99
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.54
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U14/Q (AND2X1)             0.49       6.54 r
+  U_UART_RX/U_edge_bit_counter/U43/ZN (INVX0)             0.28       6.82 f
+  U_UART_RX/U_edge_bit_counter/U85/QN (NOR2X0)            0.35       7.17 r
+  U_UART_RX/U_edge_bit_counter/U50/Q (AO22X2)             0.76       7.93 r
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[0]/D (DFFARX1)
+                                                          0.03       7.97 r
+  data arrival time                                                  7.97
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[0]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.36       9.54
+  data required time                                                 9.54
+  --------------------------------------------------------------------------
+  data required time                                                 9.54
+  data arrival time                                                 -7.97
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.58
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U14/Q (AND2X1)             0.49       6.54 r
+  U_UART_RX/U_edge_bit_counter/U43/ZN (INVX0)             0.28       6.82 f
+  U_UART_RX/U_edge_bit_counter/U85/QN (NOR2X0)            0.35       7.17 r
+  U_UART_RX/U_edge_bit_counter/U15/Q (AO22X1)             0.72       7.89 r
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[1]/D (DFFARX1)
+                                                          0.03       7.93 r
+  data arrival time                                                  7.93
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[1]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.93
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.62
+
+
+  Startpoint: prescale[0]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/complete_sample_flag_reg
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[0] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[0] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U_FSM/prescale[0] (RX_FSM)                    0.00       0.11 f
+  U_UART_RX/U_FSM/U17/ZN (INVX0)                          0.26       0.36 r
+  U_UART_RX/U_FSM/U18/ZN (INVX0)                          0.28       0.64 f
+  U_UART_RX/U_FSM/U96/QN (NOR2X0)                         0.36       1.00 r
+  U_UART_RX/U_FSM/U80/ZN (INVX0)                          0.44       1.44 f
+  U_UART_RX/U_FSM/U69/QN (NOR2X0)                         0.31       1.76 r
+  U_UART_RX/U_FSM/U72/ZN (INVX0)                          0.31       2.07 f
+  U_UART_RX/U_FSM/U98/QN (NOR2X0)                         0.31       2.38 r
+  U_UART_RX/U_FSM/U82/ZN (INVX0)                          0.31       2.69 f
+  U_UART_RX/U_FSM/U100/QN (NOR2X0)                        0.31       3.00 r
+  U_UART_RX/U_FSM/U83/ZN (INVX0)                          0.31       3.31 f
+  U_UART_RX/U_FSM/U101/QN (NOR2X0)                        0.32       3.63 r
+  U_UART_RX/U_FSM/U102/Q (AO21X1)                         0.48       4.11 r
+  U_UART_RX/U_FSM/U105/Q (XOR2X1)                         0.34       4.45 f
+  U_UART_RX/U_FSM/U46/Q (OR4X1)                           0.35       4.80 f
+  U_UART_RX/U_FSM/U57/QN (NOR4X0)                         0.42       5.22 r
+  U_UART_RX/U_FSM/U93/ZN (INVX0)                          0.32       5.54 f
+  U_UART_RX/U_FSM/U90/QN (NAND2X0)                        0.29       5.83 r
+  U_UART_RX/U_FSM/U52/QN (NAND2X1)                        0.20       6.03 f
+  U_UART_RX/U_FSM/U42/Q (OR2X1)                           0.44       6.47 f
+  U_UART_RX/U_FSM/dat_samp_en (RX_FSM)                    0.00       6.47 f
+  U_UART_RX/U_data_sampling/dat_samp_en (data_sampling)
+                                                          0.00       6.47 f
+  U_UART_RX/U_data_sampling/U56/Q (OA21X1)                0.57       7.04 f
+  U_UART_RX/U_data_sampling/U38/Q (AND2X1)                0.38       7.41 f
+  U_UART_RX/U_data_sampling/U3/Q (AO21X1)                 0.44       7.85 f
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/D (DFFARX1)
+                                                          0.03       7.88 f
+  data arrival time                                                  7.88
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_data_sampling/complete_sample_flag_reg/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.88
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.75
+
+
+  Startpoint: prescale[0]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/test_bits_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[0] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[0] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U_FSM/prescale[0] (RX_FSM)                    0.00       0.11 f
+  U_UART_RX/U_FSM/U17/ZN (INVX0)                          0.26       0.36 r
+  U_UART_RX/U_FSM/U18/ZN (INVX0)                          0.28       0.64 f
+  U_UART_RX/U_FSM/U96/QN (NOR2X0)                         0.36       1.00 r
+  U_UART_RX/U_FSM/U80/ZN (INVX0)                          0.44       1.44 f
+  U_UART_RX/U_FSM/U69/QN (NOR2X0)                         0.31       1.76 r
+  U_UART_RX/U_FSM/U72/ZN (INVX0)                          0.31       2.07 f
+  U_UART_RX/U_FSM/U98/QN (NOR2X0)                         0.31       2.38 r
+  U_UART_RX/U_FSM/U82/ZN (INVX0)                          0.31       2.69 f
+  U_UART_RX/U_FSM/U100/QN (NOR2X0)                        0.31       3.00 r
+  U_UART_RX/U_FSM/U83/ZN (INVX0)                          0.31       3.31 f
+  U_UART_RX/U_FSM/U101/QN (NOR2X0)                        0.32       3.63 r
+  U_UART_RX/U_FSM/U102/Q (AO21X1)                         0.48       4.11 r
+  U_UART_RX/U_FSM/U105/Q (XOR2X1)                         0.34       4.45 f
+  U_UART_RX/U_FSM/U46/Q (OR4X1)                           0.35       4.80 f
+  U_UART_RX/U_FSM/U57/QN (NOR4X0)                         0.42       5.22 r
+  U_UART_RX/U_FSM/U94/QN (NAND3X1)                        0.57       5.79 f
+  U_UART_RX/U_FSM/U71/QN (NAND2X0)                        0.16       5.95 r
+  U_UART_RX/U_FSM/U42/Q (OR2X1)                           0.43       6.38 r
+  U_UART_RX/U_FSM/dat_samp_en (RX_FSM)                    0.00       6.38 r
+  U_UART_RX/U_data_sampling/dat_samp_en (data_sampling)
+                                                          0.00       6.38 r
+  U_UART_RX/U_data_sampling/U6/Q (AND3X1)                 0.62       7.00 r
+  U_UART_RX/U_data_sampling/U12/QN (NAND4X0)              0.24       7.23 f
+  U_UART_RX/U_data_sampling/U45/ZN (INVX0)                0.26       7.49 r
+  U_UART_RX/U_data_sampling/U11/Q (AO22X1)                0.28       7.77 r
+  U_UART_RX/U_data_sampling/test_bits_reg[0]/D (DFFARX1)
+                                                          0.03       7.80 r
+  data arrival time                                                  7.80
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_data_sampling/test_bits_reg[0]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.80
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.75
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/Q (DFFARX2)
+                                                          0.83       0.83 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt[4] (edge_bit_counter)
+                                                          0.00       0.83 r
+  U_UART_RX/U_FSM/edge_cnt[4] (RX_FSM)                    0.00       0.83 r
+  U_UART_RX/U_FSM/U20/Z (DELLN2X2)                        2.28       3.11 r
+  U_UART_RX/U_FSM/U35/QN (NAND4X0)                        0.47       3.58 f
+  U_UART_RX/U_FSM/U86/QN (NAND2X0)                        0.16       3.74 r
+  U_UART_RX/U_FSM/U3/Q (AND4X1)                           0.37       4.11 r
+  U_UART_RX/U_FSM/U95/QN (NAND2X0)                        0.32       4.43 f
+  U_UART_RX/U_FSM/U92/QN (NOR2X0)                         0.36       4.79 r
+  U_UART_RX/U_FSM/deser_en (RX_FSM)                       0.00       4.79 r
+  U_UART_RX/U_deserializer/deser_en (deserializer)        0.00       4.79 r
+  U_UART_RX/U_deserializer/U52/ZN (INVX0)                 0.31       5.09 f
+  U_UART_RX/U_deserializer/U39/QN (NOR2X0)                0.18       5.28 r
+  U_UART_RX/U_deserializer/U5/Q (AND2X1)                  0.67       5.95 r
+  U_UART_RX/U_deserializer/U28/ZN (INVX0)                 0.46       6.41 f
+  U_UART_RX/U_deserializer/U30/ZN (INVX0)                 0.11       6.52 r
+  U_UART_RX/U_deserializer/U37/QN (NAND3X4)               0.64       7.16 f
+  U_UART_RX/U_deserializer/U51/ZN (INVX0)                 0.25       7.41 r
+  U_UART_RX/U_deserializer/U27/Q (AO22X1)                 0.31       7.71 r
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/D (DFFARX1)      0.03       7.74 r
+  data arrival time                                                  7.74
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_deserializer/P_DATA_reg[5]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.81
+
+
+  Startpoint: prescale[0]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_data_sampling/sampled_bit_reg
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  data_sampling      8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[0] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[0] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U_FSM/prescale[0] (RX_FSM)                    0.00       0.11 f
+  U_UART_RX/U_FSM/U17/ZN (INVX0)                          0.26       0.36 r
+  U_UART_RX/U_FSM/U18/ZN (INVX0)                          0.28       0.64 f
+  U_UART_RX/U_FSM/U96/QN (NOR2X0)                         0.36       1.00 r
+  U_UART_RX/U_FSM/U80/ZN (INVX0)                          0.44       1.44 f
+  U_UART_RX/U_FSM/U69/QN (NOR2X0)                         0.31       1.76 r
+  U_UART_RX/U_FSM/U72/ZN (INVX0)                          0.31       2.07 f
+  U_UART_RX/U_FSM/U98/QN (NOR2X0)                         0.31       2.38 r
+  U_UART_RX/U_FSM/U82/ZN (INVX0)                          0.31       2.69 f
+  U_UART_RX/U_FSM/U100/QN (NOR2X0)                        0.31       3.00 r
+  U_UART_RX/U_FSM/U83/ZN (INVX0)                          0.31       3.31 f
+  U_UART_RX/U_FSM/U101/QN (NOR2X0)                        0.32       3.63 r
+  U_UART_RX/U_FSM/U102/Q (AO21X1)                         0.48       4.11 r
+  U_UART_RX/U_FSM/U105/Q (XOR2X1)                         0.34       4.45 f
+  U_UART_RX/U_FSM/U46/Q (OR4X1)                           0.35       4.80 f
+  U_UART_RX/U_FSM/U57/QN (NOR4X0)                         0.42       5.22 r
+  U_UART_RX/U_FSM/U93/ZN (INVX0)                          0.32       5.54 f
+  U_UART_RX/U_FSM/U90/QN (NAND2X0)                        0.29       5.83 r
+  U_UART_RX/U_FSM/U52/QN (NAND2X1)                        0.20       6.03 f
+  U_UART_RX/U_FSM/U42/Q (OR2X1)                           0.44       6.47 f
+  U_UART_RX/U_FSM/dat_samp_en (RX_FSM)                    0.00       6.47 f
+  U_UART_RX/U_data_sampling/dat_samp_en (data_sampling)
+                                                          0.00       6.47 f
+  U_UART_RX/U_data_sampling/U55/QN (NAND2X0)              0.46       6.93 r
+  U_UART_RX/U_data_sampling/U47/ZN (INVX0)                0.27       7.20 f
+  U_UART_RX/U_data_sampling/U4/QN (OAI22X1)               0.45       7.65 r
+  U_UART_RX/U_data_sampling/sampled_bit_reg/D (DFFARX1)
+                                                          0.03       7.68 r
+  data arrival time                                                  7.68
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_data_sampling/sampled_bit_reg/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.34       9.56
+  data required time                                                 9.56
+  --------------------------------------------------------------------------
+  data required time                                                 9.56
+  data arrival time                                                 -7.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.87
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/bit_cnt_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U14/Q (AND2X1)             0.49       6.54 r
+  U_UART_RX/U_edge_bit_counter/U43/ZN (INVX0)             0.28       6.82 f
+  U_UART_RX/U_edge_bit_counter/U81/QN (NOR2X0)            0.34       7.16 r
+  U_UART_RX/U_edge_bit_counter/U13/Q (XNOR2X1)            0.47       7.63 r
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[2]/D (DFFARX1)
+                                                          0.03       7.66 r
+  data arrival time                                                  7.66
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/bit_cnt_reg[2]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.66
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.89
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/Q (DFFARX2)
+                                                          0.83       0.83 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt[4] (edge_bit_counter)
+                                                          0.00       0.83 r
+  U_UART_RX/U_FSM/edge_cnt[4] (RX_FSM)                    0.00       0.83 r
+  U_UART_RX/U_FSM/U20/Z (DELLN2X2)                        2.28       3.11 r
+  U_UART_RX/U_FSM/U35/QN (NAND4X0)                        0.47       3.58 f
+  U_UART_RX/U_FSM/U86/QN (NAND2X0)                        0.16       3.74 r
+  U_UART_RX/U_FSM/U3/Q (AND4X1)                           0.37       4.11 r
+  U_UART_RX/U_FSM/U95/QN (NAND2X0)                        0.32       4.43 f
+  U_UART_RX/U_FSM/U92/QN (NOR2X0)                         0.36       4.79 r
+  U_UART_RX/U_FSM/deser_en (RX_FSM)                       0.00       4.79 r
+  U_UART_RX/U_deserializer/deser_en (deserializer)        0.00       4.79 r
+  U_UART_RX/U_deserializer/U52/ZN (INVX0)                 0.31       5.09 f
+  U_UART_RX/U_deserializer/U39/QN (NOR2X0)                0.18       5.28 r
+  U_UART_RX/U_deserializer/U5/Q (AND2X1)                  0.67       5.95 r
+  U_UART_RX/U_deserializer/U28/ZN (INVX0)                 0.46       6.41 f
+  U_UART_RX/U_deserializer/U30/ZN (INVX0)                 0.11       6.52 r
+  U_UART_RX/U_deserializer/U4/QN (NAND3X1)                0.49       7.01 f
+  U_UART_RX/U_deserializer/U50/ZN (INVX0)                 0.24       7.25 r
+  U_UART_RX/U_deserializer/U29/Q (AO22X1)                 0.30       7.55 r
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/D (DFFARX1)      0.03       7.58 r
+  data arrival time                                                  7.58
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_deserializer/P_DATA_reg[6]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.58
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.97
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U49/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U3/Q (AO22X1)              0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/D (DFFARX2)
+                                                          0.03       7.60 f
+  data arrival time                                                  7.60
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       9.90 r
+  library setup time                                     -0.29       9.61
+  data required time                                                 9.61
+  --------------------------------------------------------------------------
+  data required time                                                 9.61
+  data arrival time                                                 -7.60
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.01
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U49/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U5/Q (AO22X1)              0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/D (DFFARX1)
+                                                          0.03       7.59 f
+  data arrival time                                                  7.59
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[2]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.03
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U48/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U4/Q (AO22X1)              0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/D (DFFARX1)
+                                                          0.03       7.59 f
+  data arrival time                                                  7.59
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[3]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.03
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U48/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U9/Q (AO22X1)              0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/D (DFFARX1)
+                                                          0.03       7.59 f
+  data arrival time                                                  7.59
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[5]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.03
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U48/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U10/Q (AO22X1)             0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/D (DFFARX1)
+                                                          0.03       7.59 f
+  data arrival time                                                  7.59
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[0]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.03
+
+
+  Startpoint: prescale[1]
+              (input port clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  edge_bit_counter   8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.10       0.10 f
+  prescale[1] (in)                                        0.01       0.11 f
+  U_UART_RX/prescale[1] (UART_RX_top)                     0.00       0.11 f
+  U_UART_RX/U28/Z (DELLN1X2)                              1.25       1.36 f
+  U_UART_RX/U9/ZN (INVX0)                                 0.30       1.66 r
+  U_UART_RX/U10/ZN (INVX0)                                0.13       1.79 f
+  U_UART_RX/U_edge_bit_counter/prescale[1] (edge_bit_counter)
+                                                          0.00       1.79 f
+  U_UART_RX/U_edge_bit_counter/U89/QN (NOR2X0)            0.31       2.10 r
+  U_UART_RX/U_edge_bit_counter/U79/ZN (INVX0)             0.31       2.41 f
+  U_UART_RX/U_edge_bit_counter/U90/QN (NOR2X0)            0.31       2.71 r
+  U_UART_RX/U_edge_bit_counter/U80/ZN (INVX0)             0.31       3.03 f
+  U_UART_RX/U_edge_bit_counter/U92/QN (NOR2X0)            0.31       3.33 r
+  U_UART_RX/U_edge_bit_counter/U83/ZN (INVX0)             0.31       3.64 f
+  U_UART_RX/U_edge_bit_counter/U94/QN (NOR2X0)            0.31       3.95 r
+  U_UART_RX/U_edge_bit_counter/U84/ZN (INVX0)             0.31       4.26 f
+  U_UART_RX/U_edge_bit_counter/U96/QN (NOR2X0)            0.32       4.58 r
+  U_UART_RX/U_edge_bit_counter/U97/Q (AO21X1)             0.48       5.07 r
+  U_UART_RX/U_edge_bit_counter/U100/Q (XOR2X1)            0.34       5.41 f
+  U_UART_RX/U_edge_bit_counter/U103/Q (OR4X1)             0.40       5.81 f
+  U_UART_RX/U_edge_bit_counter/U78/QN (NOR4X0)            0.23       6.05 r
+  U_UART_RX/U_edge_bit_counter/U77/QN (NOR2X0)            0.40       6.44 f
+  U_UART_RX/U_edge_bit_counter/U47/ZN (INVX0)             0.15       6.59 r
+  U_UART_RX/U_edge_bit_counter/U49/ZN (INVX0)             0.30       6.89 f
+  U_UART_RX/U_edge_bit_counter/U6/Q (AO22X1)              0.68       7.56 f
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/D (DFFARX1)
+                                                          0.03       7.59 f
+  data arrival time                                                  7.59
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[1]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.27       9.63
+  data required time                                                 9.63
+  --------------------------------------------------------------------------
+  data required time                                                 9.63
+  data arrival time                                                 -7.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.03
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/Q (DFFARX2)
+                                                          0.83       0.83 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt[4] (edge_bit_counter)
+                                                          0.00       0.83 r
+  U_UART_RX/U_FSM/edge_cnt[4] (RX_FSM)                    0.00       0.83 r
+  U_UART_RX/U_FSM/U20/Z (DELLN2X2)                        2.28       3.11 r
+  U_UART_RX/U_FSM/U35/QN (NAND4X0)                        0.47       3.58 f
+  U_UART_RX/U_FSM/U86/QN (NAND2X0)                        0.16       3.74 r
+  U_UART_RX/U_FSM/U3/Q (AND4X1)                           0.37       4.11 r
+  U_UART_RX/U_FSM/U95/QN (NAND2X0)                        0.32       4.43 f
+  U_UART_RX/U_FSM/U92/QN (NOR2X0)                         0.36       4.79 r
+  U_UART_RX/U_FSM/deser_en (RX_FSM)                       0.00       4.79 r
+  U_UART_RX/U_deserializer/deser_en (deserializer)        0.00       4.79 r
+  U_UART_RX/U_deserializer/U52/ZN (INVX0)                 0.31       5.09 f
+  U_UART_RX/U_deserializer/U39/QN (NOR2X0)                0.18       5.28 r
+  U_UART_RX/U_deserializer/U5/Q (AND2X1)                  0.67       5.95 r
+  U_UART_RX/U_deserializer/U3/QN (NAND3X1)                0.73       6.68 f
+  U_UART_RX/U_deserializer/U53/ZN (INVX0)                 0.24       6.92 r
+  U_UART_RX/U_deserializer/U25/Q (AO22X1)                 0.30       7.22 r
+  U_UART_RX/U_deserializer/P_DATA_reg[4]/D (DFFARX1)      0.03       7.25 r
+  data arrival time                                                  7.25
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_deserializer/P_DATA_reg[4]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.25
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.30
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/Q (DFFARX2)
+                                                          0.83       0.83 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt[4] (edge_bit_counter)
+                                                          0.00       0.83 r
+  U_UART_RX/U_FSM/edge_cnt[4] (RX_FSM)                    0.00       0.83 r
+  U_UART_RX/U_FSM/U20/Z (DELLN2X2)                        2.28       3.11 r
+  U_UART_RX/U_FSM/U35/QN (NAND4X0)                        0.47       3.58 f
+  U_UART_RX/U_FSM/U86/QN (NAND2X0)                        0.16       3.74 r
+  U_UART_RX/U_FSM/U3/Q (AND4X1)                           0.37       4.11 r
+  U_UART_RX/U_FSM/U95/QN (NAND2X0)                        0.32       4.43 f
+  U_UART_RX/U_FSM/U92/QN (NOR2X0)                         0.36       4.79 r
+  U_UART_RX/U_FSM/deser_en (RX_FSM)                       0.00       4.79 r
+  U_UART_RX/U_deserializer/deser_en (deserializer)        0.00       4.79 r
+  U_UART_RX/U_deserializer/U52/ZN (INVX0)                 0.31       5.09 f
+  U_UART_RX/U_deserializer/U39/QN (NOR2X0)                0.18       5.28 r
+  U_UART_RX/U_deserializer/U5/Q (AND2X1)                  0.67       5.95 r
+  U_UART_RX/U_deserializer/U36/QN (NAND3X1)               0.73       6.68 f
+  U_UART_RX/U_deserializer/U49/ZN (INVX0)                 0.24       6.92 r
+  U_UART_RX/U_deserializer/U23/Q (AO22X1)                 0.30       7.22 r
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/D (DFFARX1)      0.03       7.25 r
+  data arrival time                                                  7.25
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_deserializer/P_DATA_reg[3]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -7.25
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.30
+
+
+  Startpoint: U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Endpoint: U_UART_RX/U_deserializer/P_DATA_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_rx_clk)
+  Path Group: fun_rx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_RX_top        8000                  saed90nm_max
+  RX_FSM             8000                  saed90nm_max
+  deserializer       8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_rx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/CLK (DFFARX2)
+                                                          0.00       0.00 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt_reg[4]/Q (DFFARX2)
+                                                          0.83       0.83 r
+  U_UART_RX/U_edge_bit_counter/edge_cnt[4] (edge_bit_counter)
+                                                          0.00       0.83 r
+  U_UART_RX/U_FSM/edge_cnt[4] (RX_FSM)                    0.00       0.83 r
+  U_UART_RX/U_FSM/U20/Z (DELLN2X2)                        2.28       3.11 r
+  U_UART_RX/U_FSM/U35/QN (NAND4X0)                        0.47       3.58 f
+  U_UART_RX/U_FSM/U86/QN (NAND2X0)                        0.16       3.74 r
+  U_UART_RX/U_FSM/U3/Q (AND4X1)                           0.37       4.11 r
+  U_UART_RX/U_FSM/U95/QN (NAND2X0)                        0.32       4.43 f
+  U_UART_RX/U_FSM/U92/QN (NOR2X0)                         0.36       4.79 r
+  U_UART_RX/U_FSM/deser_en (RX_FSM)                       0.00       4.79 r
+  U_UART_RX/U_deserializer/deser_en (deserializer)        0.00       4.79 r
+  U_UART_RX/U_deserializer/U52/ZN (INVX0)                 0.31       5.09 f
+  U_UART_RX/U_deserializer/U39/QN (NOR2X0)                0.18       5.28 r
+  U_UART_RX/U_deserializer/U38/Q (AND3X1)                 0.73       6.00 r
+  U_UART_RX/U_deserializer/U41/QN (NAND2X0)               0.31       6.31 f
+  U_UART_RX/U_deserializer/U40/ZN (INVX0)                 0.26       6.57 r
+  U_UART_RX/U_deserializer/U20/Q (AO22X1)                 0.31       6.88 r
+  U_UART_RX/U_deserializer/P_DATA_reg[1]/D (DFFARX1)      0.03       6.91 r
+  data arrival time                                                  6.91
+
+  clock fun_rx_clk (rise edge)                           10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.10       9.90
+  U_UART_RX/U_deserializer/P_DATA_reg[1]/CLK (DFFARX1)
+                                                          0.00       9.90 r
+  library setup time                                     -0.35       9.55
+  data required time                                                 9.55
+  --------------------------------------------------------------------------
+  data required time                                                 9.55
+  data arrival time                                                 -6.91
+  --------------------------------------------------------------------------
+  slack (MET)                                                        2.64
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U52/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U23/Q (AO221X1)                  0.76       3.91 r
+  U_UART_TX/U_SERIALIZER/count_reg[0]/D (DFFASX1)         0.03       3.94 r
+  data arrival time                                                  3.94
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/count_reg[0]/CLK (DFFASX1)       0.00      19.70 r
+  library setup time                                     -0.39      19.31
+  data required time                                                19.31
+  --------------------------------------------------------------------------
+  data required time                                                19.31
+  data arrival time                                                 -3.94
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.36
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/ser_data_reg
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U53/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U18/Q (AO222X1)                  0.77       3.93 r
+  U_UART_TX/U_SERIALIZER/ser_data_reg/D (DFFARX1)         0.03       3.96 r
+  data arrival time                                                  3.96
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/ser_data_reg/CLK (DFFARX1)       0.00      19.70 r
+  library setup time                                     -0.36      19.34
+  data required time                                                19.34
+  --------------------------------------------------------------------------
+  data required time                                                19.34
+  data arrival time                                                 -3.96
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.38
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U52/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U21/Q (AO22X1)                   0.70       3.85 r
+  U_UART_TX/U_SERIALIZER/count_reg[3]/D (DFFARX1)         0.03       3.88 r
+  data arrival time                                                  3.88
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/count_reg[3]/CLK (DFFARX1)       0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.88
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.47
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U53/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U49/Q (AND2X1)                   0.65       3.80 r
+  U_UART_TX/U_SERIALIZER/count_reg[1]/D (DFFARX1)         0.03       3.84 r
+  data arrival time                                                  3.84
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/count_reg[1]/CLK (DFFARX1)       0.00      19.70 r
+  library setup time                                     -0.34      19.36
+  data required time                                                19.36
+  --------------------------------------------------------------------------
+  data required time                                                19.36
+  data arrival time                                                 -3.84
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.52
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U53/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U8/Q (AND2X1)                    0.65       3.80 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/D (DFFARX1)         0.03       3.84 r
+  data arrival time                                                  3.84
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00      19.70 r
+  library setup time                                     -0.34      19.36
+  data required time                                                19.36
+  --------------------------------------------------------------------------
+  data required time                                                19.36
+  data arrival time                                                 -3.84
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.52
+
+
+  Startpoint: U_UART_TX/U_SERIALIZER/count_reg[4]
+              (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/count_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U_UART_TX/U_SERIALIZER/count_reg[4]/CLK (DFFARX1)       0.00       0.00 r
+  U_UART_TX/U_SERIALIZER/count_reg[4]/Q (DFFARX1)         0.67       0.67 r
+  U_UART_TX/U_SERIALIZER/U61/QN (NOR2X0)                  0.39       1.06 f
+  U_UART_TX/U_SERIALIZER/U24/QN (NAND4X0)                 0.20       1.26 r
+  U_UART_TX/U_SERIALIZER/U26/ZN (INVX0)                   0.34       1.60 f
+  U_UART_TX/U_SERIALIZER/U27/ZN (INVX0)                   0.26       1.86 r
+  U_UART_TX/U_SERIALIZER/U59/QN (NAND2X0)                 0.32       2.18 f
+  U_UART_TX/U_SERIALIZER/U50/Q (OR2X1)                    0.44       2.62 f
+  U_UART_TX/U_SERIALIZER/U52/ZN (INVX0)                   0.53       3.15 r
+  U_UART_TX/U_SERIALIZER/U9/Q (AND2X1)                    0.62       3.77 r
+  U_UART_TX/U_SERIALIZER/count_reg[2]/D (DFFARX1)         0.03       3.80 r
+  data arrival time                                                  3.80
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/count_reg[2]/CLK (DFFARX1)       0.00      19.70 r
+  library setup time                                     -0.34      19.36
+  data required time                                                19.36
+  --------------------------------------------------------------------------
+  data required time                                                19.36
+  data arrival time                                                 -3.80
+  --------------------------------------------------------------------------
+  slack (MET)                                                       15.56
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U6/Z (DELLN1X2)                               1.20       1.41 f
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.41 f
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.55       1.95 r
+  U_UART_TX/U_PARITY_CALC/U30/ZN (INVX0)                  0.53       2.49 f
+  U_UART_TX/U_PARITY_CALC/U29/ZN (INVX0)                  0.14       2.62 r
+  U_UART_TX/U_PARITY_CALC/U15/Q (AO22X1)                  0.69       3.31 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/D (DFFARX1)     0.03       3.34 r
+  data arrival time                                                  3.34
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[6]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.34
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.01
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U6/Z (DELLN1X2)                               1.20       1.41 f
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.41 f
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.55       1.95 r
+  U_UART_TX/U_PARITY_CALC/U30/ZN (INVX0)                  0.53       2.49 f
+  U_UART_TX/U_PARITY_CALC/U29/ZN (INVX0)                  0.14       2.62 r
+  U_UART_TX/U_PARITY_CALC/U13/Q (AO22X1)                  0.69       3.31 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/D (DFFARX1)     0.03       3.34 r
+  data arrival time                                                  3.34
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[4]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.34
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.01
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[7]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U6/Z (DELLN1X2)                               1.20       1.41 f
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.41 f
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.55       1.95 r
+  U_UART_TX/U_PARITY_CALC/U30/ZN (INVX0)                  0.53       2.49 f
+  U_UART_TX/U_PARITY_CALC/U29/ZN (INVX0)                  0.14       2.62 r
+  U_UART_TX/U_PARITY_CALC/U16/Q (AO22X1)                  0.69       3.31 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/D (DFFARX1)     0.03       3.34 r
+  data arrival time                                                  3.34
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[7]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.34
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.01
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[7]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U7/Z (DELLN1X2)                               1.19       1.40 f
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.40 f
+  U_UART_TX/U_SERIALIZER/U81/ZN (INVX0)                   0.28       1.68 r
+  U_UART_TX/U_SERIALIZER/U77/ZN (INVX0)                   0.29       1.97 f
+  U_UART_TX/U_SERIALIZER/U76/ZN (INVX0)                   0.53       2.50 r
+  U_UART_TX/U_SERIALIZER/U17/Q (AO22X1)                   0.69       3.19 r
+  U_UART_TX/U_SERIALIZER/data_reg[7]/D (DFFARX1)          0.03       3.22 r
+  data arrival time                                                  3.22
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[7]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.13
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[6]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U7/Z (DELLN1X2)                               1.19       1.40 f
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.40 f
+  U_UART_TX/U_SERIALIZER/U81/ZN (INVX0)                   0.28       1.68 r
+  U_UART_TX/U_SERIALIZER/U77/ZN (INVX0)                   0.29       1.97 f
+  U_UART_TX/U_SERIALIZER/U76/ZN (INVX0)                   0.53       2.50 r
+  U_UART_TX/U_SERIALIZER/U16/Q (AO22X1)                   0.69       3.19 r
+  U_UART_TX/U_SERIALIZER/data_reg[6]/D (DFFARX1)          0.03       3.22 r
+  data arrival time                                                  3.22
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[6]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.13
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 f
+  TX_IN_V (in)                                            0.01       0.21 f
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 f
+  U_UART_TX/U7/Z (DELLN1X2)                               1.19       1.40 f
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.40 f
+  U_UART_TX/U_SERIALIZER/U81/ZN (INVX0)                   0.28       1.68 r
+  U_UART_TX/U_SERIALIZER/U77/ZN (INVX0)                   0.29       1.97 f
+  U_UART_TX/U_SERIALIZER/U76/ZN (INVX0)                   0.53       2.50 r
+  U_UART_TX/U_SERIALIZER/U15/Q (AO22X1)                   0.69       3.19 r
+  U_UART_TX/U_SERIALIZER/data_reg[5]/D (DFFARX1)          0.03       3.22 r
+  data arrival time                                                  3.22
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[5]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.22
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.13
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[5]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U6/Z (DELLN1X2)                               1.15       1.36 r
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.36 r
+  U_UART_TX/U_PARITY_CALC/U34/ZN (INVX0)                  0.57       1.94 f
+  U_UART_TX/U_PARITY_CALC/U32/ZN (INVX0)                  0.53       2.47 r
+  U_UART_TX/U_PARITY_CALC/U14/Q (AO22X1)                  0.69       3.16 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/D (DFFARX2)     0.03       3.19 r
+  data arrival time                                                  3.19
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[5]/CLK (DFFARX2)
+                                                          0.00      19.70 r
+  library setup time                                     -0.36      19.34
+  data required time                                                19.34
+  --------------------------------------------------------------------------
+  data required time                                                19.34
+  data arrival time                                                 -3.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.15
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U6/Z (DELLN1X2)                               1.15       1.36 r
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.36 r
+  U_UART_TX/U_PARITY_CALC/U34/ZN (INVX0)                  0.57       1.94 f
+  U_UART_TX/U_PARITY_CALC/U32/ZN (INVX0)                  0.53       2.47 r
+  U_UART_TX/U_PARITY_CALC/U12/Q (AO22X1)                  0.69       3.15 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/D (DFFARX1)     0.03       3.19 r
+  data arrival time                                                  3.19
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[3]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.16
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U6/Z (DELLN1X2)                               1.15       1.36 r
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.36 r
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.57       1.94 f
+  U_UART_TX/U_PARITY_CALC/U31/ZN (INVX0)                  0.53       2.47 r
+  U_UART_TX/U_PARITY_CALC/U11/Q (AO22X1)                  0.69       3.15 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/D (DFFARX1)     0.03       3.19 r
+  data arrival time                                                  3.19
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[2]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.16
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[1]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U6/Z (DELLN1X2)                               1.15       1.36 r
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.36 r
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.57       1.94 f
+  U_UART_TX/U_PARITY_CALC/U31/ZN (INVX0)                  0.53       2.47 r
+  U_UART_TX/U_PARITY_CALC/U10/Q (AO22X1)                  0.69       3.15 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/D (DFFARX1)     0.03       3.19 r
+  data arrival time                                                  3.19
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[1]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.16
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_PARITY_CALC/par_data_reg[0]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Parity_calc        8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U6/Z (DELLN1X2)                               1.15       1.36 r
+  U_UART_TX/U_PARITY_CALC/Data_Valid (Parity_calc)        0.00       1.36 r
+  U_UART_TX/U_PARITY_CALC/U35/ZN (INVX0)                  0.57       1.94 f
+  U_UART_TX/U_PARITY_CALC/U31/ZN (INVX0)                  0.53       2.47 r
+  U_UART_TX/U_PARITY_CALC/U9/Q (AO22X1)                   0.69       3.15 r
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/D (DFFARX1)     0.03       3.19 r
+  data arrival time                                                  3.19
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_PARITY_CALC/par_data_reg[0]/CLK (DFFARX1)
+                                                          0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.16
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[4]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U7/Z (DELLN1X2)                               1.14       1.35 r
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.35 r
+  U_UART_TX/U_SERIALIZER/U80/ZN (INVX0)                   0.30       1.65 f
+  U_UART_TX/U_SERIALIZER/U79/ZN (INVX0)                   0.26       1.92 r
+  U_UART_TX/U_SERIALIZER/U72/ZN (INVX0)                   0.28       2.19 f
+  U_UART_TX/U_SERIALIZER/U68/ZN (INVX0)                   0.27       2.46 r
+  U_UART_TX/U_SERIALIZER/U14/Q (AO22X1)                   0.68       3.14 r
+  U_UART_TX/U_SERIALIZER/data_reg[4]/D (DFFARX1)          0.03       3.18 r
+  data arrival time                                                  3.18
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[4]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.17
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[3]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U7/Z (DELLN1X2)                               1.14       1.35 r
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.35 r
+  U_UART_TX/U_SERIALIZER/U80/ZN (INVX0)                   0.30       1.65 f
+  U_UART_TX/U_SERIALIZER/U79/ZN (INVX0)                   0.26       1.92 r
+  U_UART_TX/U_SERIALIZER/U72/ZN (INVX0)                   0.28       2.19 f
+  U_UART_TX/U_SERIALIZER/U68/ZN (INVX0)                   0.27       2.46 r
+  U_UART_TX/U_SERIALIZER/U13/Q (AO22X1)                   0.68       3.14 r
+  U_UART_TX/U_SERIALIZER/data_reg[3]/D (DFFARX1)          0.03       3.18 r
+  data arrival time                                                  3.18
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[3]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.17
+
+
+  Startpoint: TX_IN_V (input port clocked by fun_tx_clk)
+  Endpoint: U_UART_TX/U_SERIALIZER/data_reg[2]
+            (rising edge-triggered flip-flop clocked by fun_tx_clk)
+  Path Group: fun_tx_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  UART_top           8000                  saed90nm_max
+  UART_TX_top        8000                  saed90nm_max
+  Serializer         8000                  saed90nm_max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock fun_tx_clk (rise edge)                            0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.20       0.20 r
+  TX_IN_V (in)                                            0.01       0.21 r
+  U_UART_TX/Data_Valid (UART_TX_top)                      0.00       0.21 r
+  U_UART_TX/U7/Z (DELLN1X2)                               1.14       1.35 r
+  U_UART_TX/U_SERIALIZER/Data_Valid (Serializer)          0.00       1.35 r
+  U_UART_TX/U_SERIALIZER/U80/ZN (INVX0)                   0.30       1.65 f
+  U_UART_TX/U_SERIALIZER/U79/ZN (INVX0)                   0.26       1.92 r
+  U_UART_TX/U_SERIALIZER/U72/ZN (INVX0)                   0.28       2.19 f
+  U_UART_TX/U_SERIALIZER/U68/ZN (INVX0)                   0.27       2.46 r
+  U_UART_TX/U_SERIALIZER/U12/Q (AO22X1)                   0.68       3.14 r
+  U_UART_TX/U_SERIALIZER/data_reg[2]/D (DFFARX1)          0.03       3.18 r
+  data arrival time                                                  3.18
+
+  clock fun_tx_clk (rise edge)                           20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.30      19.70
+  U_UART_TX/U_SERIALIZER/data_reg[2]/CLK (DFFARX1)        0.00      19.70 r
+  library setup time                                     -0.35      19.35
+  data required time                                                19.35
+  --------------------------------------------------------------------------
+  data required time                                                19.35
+  data arrival time                                                 -3.18
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.17
+
+
+1
